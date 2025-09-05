@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #020238;
+    font-family: sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    font-size: 1.2rem;
+    background-color: #020237;
+    color: #ffffff;
+}
+
+.nome h1 {
+    font-size: 1.5rem;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    margin-left: -420px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.lista ul {
+    margin-left: 40px;
+}
+
+.login ul li {
+    margin-left: 20px;
+}
+
+.login a {
+    text-decoration: none;
+    color: white;
+}
+
+.signup {
+    background-color: #ff7b3d;
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 50px;
+}
+
+.texto h1 {
+    font-size: 4rem;
+    color: #cf5d40;
+    line-height: 1.2;
+}
+
+.texto p {
+    font-size: 1.2rem;
+    color: white;
+    margin-top: 20px;
+}
+
+.highlight {
+    background: white;
+    color: #020238;
+    padding: 0 8px;
+    border-radius: 4px;
+}
+
+.imagem img {
+    width: 40vw;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* ========================= */
+/* BOTÕES DE DOWNLOAD        */
+/* ========================= */
+.store-badges {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.badge {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 8px;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: black;
+    width: 180px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.badge:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.badge img {
+    height: 30px;
+    width: auto;
+    margin-right: 10px;
+}
+
+.lines {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.lines small {
+    font-size: 0.7rem;
+    color: #555;
+}
+
+.lines strong {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000;
+}
